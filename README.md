@@ -1,4 +1,4 @@
-![Ramakrishnan A M, AI and Backend Engineer](assets/banner.svg)
+# Ramakrishnan A M
 
 AI & Backend Engineer building LLM and agentic applications, and always learning.
 
