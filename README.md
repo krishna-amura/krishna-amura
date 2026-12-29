@@ -1,6 +1,6 @@
 ![Ramakrishnan A M, AI and Backend Engineer](assets/banner.svg)
 
-I'm an AI & Backend Engineer building LLM and agentic applications.
+AI & Backend Engineer building LLM and agentic applications, and always learning.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/krishna-amura/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramakrishnan.a.mu@gmail.com)
@@ -15,6 +15,14 @@ A hybrid CNN and Extreme Learning Machine model that flags anomalies in water se
 
 ## Open source
 - [strands-agents/harness-sdk#7582](https://github.com/strands-agents/harness-sdk/pull/7582): read MCP config files as UTF-8 (open pull request)
+
+## GitHub activity
+
+![Contributions over the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krishna-amura&theme=tokyonight)
+
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishna-amura&theme=tokyonight) ![Languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=krishna-amura&theme=tokyonight)
+
+![Contribution streak](https://streak-stats.demolab.com/?user=krishna-amura&theme=tokyonight)
 
 ## Certifications
 
