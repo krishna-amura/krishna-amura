@@ -15,9 +15,6 @@ AI & Backend Engineer building LLM and agentic applications, and always learning
 ### [Water quality anomaly detection](https://github.com/krishna-amura/Water-Quality-Anomaly-Detection)
 A hybrid CNN and Extreme Learning Machine model that flags anomalies in water sensor data. Team project; I'm second author of the [paper in Global NEST Journal](https://doi.org/10.30955/gnj.003923).
 
-## Open source
-- [strands-agents/harness-sdk#7582](https://github.com/strands-agents/harness-sdk/pull/7582): read MCP config files as UTF-8 (open pull request)
-
 ## Certifications
 
 <p>
