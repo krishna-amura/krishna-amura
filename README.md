@@ -2,6 +2,8 @@
 
 AI & Backend Engineer building LLM and agentic applications, and always learning.
 
+🔭 Currently: contributing to open-source agent tooling and building LLM projects on the side.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/krishna-amura/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramakrishnan.a.mu@gmail.com)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/ramakrishnan-a-m)
