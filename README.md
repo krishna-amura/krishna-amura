@@ -16,14 +16,6 @@ A hybrid CNN and Extreme Learning Machine model that flags anomalies in water se
 ## Open source
 - [strands-agents/harness-sdk#7582](https://github.com/strands-agents/harness-sdk/pull/7582): read MCP config files as UTF-8 (open pull request)
 
-## GitHub activity
-
-![Contributions over the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krishna-amura&theme=tokyonight)
-
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishna-amura&theme=tokyonight) ![Languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=krishna-amura&theme=tokyonight)
-
-![Contribution streak](https://streak-stats.demolab.com/?user=krishna-amura&theme=tokyonight)
-
 ## Certifications
 
 <p>
